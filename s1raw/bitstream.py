@@ -34,7 +34,7 @@ class FieldExtractor:
         self._total_bits = len(data) * 8
 
     def bits(self, start_bit: int, length: int) -> int:
-        return get_bits(self._value, self._total_bits_, start_bit, length)
+        return get_bits(self._value, self._total_bits, start_bit, length)
 
     def octet_bits(self, octet: int, bit: int, length: int) -> int:
         """Return a field addressed as in the ESA tables: byte `octet`, bit `bit`.
